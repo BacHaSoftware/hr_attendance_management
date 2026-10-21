@@ -1,0 +1,25 @@
+<odoo>
+    <!-- The time off description is required on the forms (Odoo 20 already limits the half-day periods to
+         half-day time off types) -->
+    <record id="bhs_hr_leave_view_form_inherit" model="ir.ui.view">
+        <field name="name">bhs.hr.leave.view.form.inherit</field>
+        <field name="model">hr.leave</field>
+        <field name="inherit_id" ref="hr_holidays.hr_leave_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="attributes">
+                <attribute name="required">True</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="bhs_hr_leave_view_form_manager_inherit" model="ir.ui.view">
+        <field name="name">bhs.hr.leave.view.form.manager.inherit</field>
+        <field name="model">hr.leave</field>
+        <field name="inherit_id" ref="hr_holidays.hr_leave_view_form_manager"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="attributes">
+                <attribute name="required">True</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

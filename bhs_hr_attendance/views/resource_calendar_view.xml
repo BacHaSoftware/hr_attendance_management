@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <odoo>
 	<record id="bhs_resource_calendar_form_inherit" model="ir.ui.view">
 		<field name="name">bhs.resource.calendar.form.inherit</field>

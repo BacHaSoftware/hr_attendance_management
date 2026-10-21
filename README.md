@@ -124,7 +124,7 @@ Module allows to check in with location, multi workingtime, tracking late minute
 
 #### Featured Highlight:
 
-🌟 <code>Simple Setup</code>: Configure directly in settings: whitelist IP, working schedules. There are 3 attendance locations after installed module: home, company, other, you can edit them at menu attendance location config.
+🌟 <code>Simple Setup</code>: Configure directly in settings: whitelist IP, working schedules. There are 3 attendance locations after installed module: home, company, other, you can edit them at menu attendance location config. New attendances default to the company location; upgrading to 20.0.1.0.4 sets it on older attendances saved without one.
 
 🌟 <code>Comprehensive Attendance Management</code>: Provide comprehensive solutions to problem related to employees attendance management.
 

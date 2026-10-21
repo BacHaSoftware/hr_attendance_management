@@ -1,0 +1,4 @@
+id,name,model_id,group_id/id,operation,domain
+access_hr_attendance_location_user,hr.attendance.location.user,hr.attendance.location,base.group_user,r,
+access_hr_attendance_location_admin,hr.attendance.location.admin,hr.attendance.location,base.group_system,crud,
+access_hr_attendance_location_manager,hr.attendance.location.manager,hr.attendance.location,hr_attendance.group_hr_attendance_manager,crud,

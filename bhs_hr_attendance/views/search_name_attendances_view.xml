@@ -1,7 +1,6 @@
-<?xml version="1.0"?>
 <odoo>
-
-    <record id="hr_attendance_view_filter_inherit" model="ir.ui.view">
+    <!-- Own xmlid, so the "Last Month" filter of attendance_late_time_view.xml is kept -->
+    <record id="hr_attendance_view_filter_active_employee" model="ir.ui.view">
         <field name="name">hr_attendance_view_filter.inherit</field>
         <field name="model">hr.attendance</field>
         <field name="inherit_id" ref="hr_attendance.hr_attendance_view_filter"/>
@@ -20,5 +19,4 @@
     <record id="hr_attendance.hr_attendance_action" model="ir.actions.act_window">
         <field name="context">{'search_default_filter_active_employee': 1}</field>
     </record>
-
 </odoo>

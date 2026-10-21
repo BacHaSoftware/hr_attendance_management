@@ -1,0 +1,13 @@
+<odoo>
+    <record id="bhs_hr_work_location_form_view" model="ir.ui.view">
+        <field name="name">bhs.hr.work.location.form.view.inherit</field>
+        <field name="model">hr.work.location</field>
+        <field name="inherit_id" ref="hr.hr_work_location_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/group/group[2]" position="inside">
+                <field name="radius" invisible="1"/>
+                <field string="Radius" name="radius"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -4,10 +4,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 17.0-20231113\n"
+"Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-06 07:54+0000\n"
-"PO-Revision-Date: 2023-12-06 07:54+0000\n"
+"POT-Creation-Date: 2024-11-13 09:29+0000\n"
+"PO-Revision-Date: 2024-11-13 09:29+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -31,7 +31,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee_public__break_to
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_resource_calendar__break_to
 msgid "Afternoon Start Time"
-msgstr "Giờ vào làm buổi chiều"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #. odoo-javascript
@@ -39,27 +39,27 @@ msgstr "Giờ vào làm buổi chiều"
 #: model:ir.model,name:bhs_hr_attendance.model_hr_attendance
 #, python-format
 msgid "Attendance"
-msgstr "Chấm công"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model_terms:ir.ui.view,arch_db:bhs_hr_attendance.hr_attendance_location_tree_view
 msgid "Attendance Location"
-msgstr "Địa điểm chấm công"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.ui.menu,name:bhs_hr_attendance.menu_hr_attendance_location_config
 msgid "Attendance Location Config"
-msgstr "Cấu hình địa điểm chấm công"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.actions.act_window,name:bhs_hr_attendance.hr_attendance_location_action
 msgid "Attendance Locations"
-msgstr "Địa điểm chấm công"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance__attendance_time_off
 msgid "Attendance Time Off"
-msgstr "Vắng mặt"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee__is_attending
@@ -78,7 +78,7 @@ msgstr ""
 #: code:addons/bhs_hr_attendance/static/src/components/attendance_menu/attendance_menu.xml:0
 #, python-format
 msgid "Before"
-msgstr "Trước"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #. odoo-python
@@ -96,13 +96,13 @@ msgstr ""
 #: code:addons/bhs_hr_attendance/static/src/components/attendance_menu/attendance_menu.xml:0
 #, python-format
 msgid "Check in at"
-msgstr "Check-in lúc"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance__attendance_location
 #: model_terms:ir.ui.view,arch_db:bhs_hr_attendance.view_attendance_late_tree
 msgid "Check in location"
-msgstr "Địa điểm check-in"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #. odoo-javascript
@@ -120,6 +120,11 @@ msgstr ""
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance_location__code
 msgid "Code"
+msgstr ""
+
+#. module: bhs_hr_attendance
+#: model:hr.attendance.location,name:bhs_hr_attendance.bhs_attendance_location_company
+msgid "Company"
 msgstr ""
 
 #. module: bhs_hr_attendance
@@ -147,7 +152,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance__out_device
 #: model_terms:ir.ui.view,arch_db:bhs_hr_attendance.bhs_hr_attendance_form_inherit
 msgid "Device"
-msgstr "Thiết bị"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model_terms:ir.ui.view,arch_db:bhs_hr_attendance.bhs_hr_attendance_tree_inherit
@@ -170,18 +175,23 @@ msgid "HR Attendance: Auto Checkout 06:00"
 msgstr ""
 
 #. module: bhs_hr_attendance
-#: model:ir.actions.server,name:bhs_hr_attendance.bhs_ir_cron_data_checkout_17h15_ir_actions_server
-msgid "HR Attendance: Auto Checkout 17:15"
+#: model:ir.actions.server,name:bhs_hr_attendance.bhs_ir_cron_data_checkout_17h30_ir_actions_server
+msgid "HR Attendance: Auto Checkout 17:30"
 msgstr ""
 
 #. module: bhs_hr_attendance
-#: model:ir.actions.server,name:bhs_hr_attendance.bhs_ir_cron_data_checkout_17h45_ir_actions_server
-msgid "HR Attendance: Auto Checkout 17:45"
+#: model:ir.actions.server,name:bhs_hr_attendance.bhs_ir_cron_data_checkout_18h00_ir_actions_server
+msgid "HR Attendance: Auto Checkout 18:00"
 msgstr ""
 
 #. module: bhs_hr_attendance
-#: model:ir.actions.server,name:bhs_hr_attendance.bhs_ir_cron_data_checkout_18h15_ir_actions_server
-msgid "HR Attendance: Auto Checkout 18:15"
+#: model:ir.actions.server,name:bhs_hr_attendance.bhs_ir_cron_late_notification_ir_actions_server
+msgid "HR Attendance: Notification late minutes"
+msgstr ""
+
+#. module: bhs_hr_attendance
+#: model:hr.attendance.location,name:bhs_hr_attendance.bhs_attendance_location_home
+msgid "Home"
 msgstr ""
 
 #. module: bhs_hr_attendance
@@ -197,7 +207,7 @@ msgstr ""
 #. module: bhs_hr_attendance
 #: model_terms:ir.ui.view,arch_db:bhs_hr_attendance.res_config_settings_view_form
 msgid "Input whitelist ip like ['117.6.134.241', '117.6.135.148']"
-msgstr "Nhập IP tương tự như ['117.6.134.241', '117.6.135.148']"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee__is_late
@@ -239,17 +249,17 @@ msgstr ""
 #: code:addons/bhs_hr_attendance/models/hr_employee.py:0
 #, python-format
 msgid "Location attendance not found!"
-msgstr "Không tìm thấy địa điểm chấm công này"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance_location__main_location
 msgid "Main location"
-msgstr "Địa điểm chính"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance__minutes_late
 msgid "Minutes Late "
-msgstr "Số phút muộn"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee__break_from
@@ -257,7 +267,7 @@ msgstr "Số phút muộn"
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee_public__break_from
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_resource_calendar__break_from
 msgid "Morning End Time"
-msgstr "Giờ kết thúc buổi sáng"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance_location__name
@@ -267,27 +277,37 @@ msgstr ""
 #. module: bhs_hr_attendance
 #: model_terms:ir.actions.act_window,help:bhs_hr_attendance.hr_attendance_action_late
 msgid "No attendance records found"
-msgstr "Không tìm thấy bản ghi chấm công"
+msgstr ""
+
+#. module: bhs_hr_attendance
+#: model:hr.attendance.location,name:bhs_hr_attendance.bhs_attendance_location_other
+msgid "Other"
+msgstr ""
+
+#. module: bhs_hr_attendance
+#: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance__overtime_hours
+msgid "Over Time"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.ui.menu,name:bhs_hr_attendance.menu_hr_attendance_attendances_late
 msgid "Report Late Attendances"
-msgstr "Báo báo chấm công muộn"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model,name:bhs_hr_attendance.model_resource_calendar
 msgid "Resource Working Time"
-msgstr "Lịch làm việc"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model_terms:ir.ui.view,arch_db:bhs_hr_attendance.bhs_users_restrict_attendance_form_view
 msgid "Restrict Attendance"
-msgstr "Hạn chế chấm công"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_res_users__restrict_attendance
 msgid "Restrict attendance"
-msgstr "Hạn chế chấm công"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance_location__sequence
@@ -299,7 +319,7 @@ msgstr ""
 #: code:addons/bhs_hr_attendance/static/src/components/attendance_menu/attendance_menu.xml:0
 #, python-format
 msgid "Since"
-msgstr "Từ"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,help:bhs_hr_attendance.field_hr_employee__working_hour_from
@@ -310,18 +330,16 @@ msgid ""
 "Start and End time of working.\n"
 "A specific value of 24:00 is interpreted as 23:59:59.999999."
 msgstr ""
-"Thời gian bắt đầu và kết thúc làm việc.\n"
-"Giá trị cụ thể là 24:00 được hiểu là 23:59:59.999999."
 
 #. module: bhs_hr_attendance
 #: model_terms:ir.actions.act_window,help:bhs_hr_attendance.hr_attendance_action_late
 msgid "The late attendance records of your employees will be displayed here."
-msgstr "Hồ sơ đi làm muộn của nhân viên sẽ được hiển thị ở đây."
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_attendance__time_check_in
 msgid "Time Check In"
-msgstr "Thời gian check-in"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model,name:bhs_hr_attendance.model_hr_leave
@@ -335,7 +353,7 @@ msgstr ""
 #: code:addons/bhs_hr_attendance/static/src/components/attendance_menu/attendance_menu.xml:0
 #, python-format
 msgid "Total today"
-msgstr "Tổng cộng hôm nay"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #. odoo-python
@@ -361,7 +379,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee_public__working_hour_from
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_resource_calendar__hour_from
 msgid "Work from"
-msgstr "Bắt đầu làm việc từ"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee__working_hour_to
@@ -369,28 +387,28 @@ msgstr "Bắt đầu làm việc từ"
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_hr_employee_public__working_hour_to
 #: model:ir.model.fields,field_description:bhs_hr_attendance.field_resource_calendar__hour_to
 msgid "Work to"
-msgstr "Kết thúc làm việc lúc"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #. odoo-python
 #: code:addons/bhs_hr_attendance/models/hr_employee.py:0
 #, python-format
 msgid "You are not allowed to check in outside the company's IP range!"
-msgstr "Bạn không được phép check-in ngoài phạm vi IP của công ty!"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #. odoo-javascript
 #: code:addons/bhs_hr_attendance/static/src/components/attendance_menu/attendance_menu.xml:0
 #, python-format
 msgid "You checked in late"
-msgstr "Bạn đã chấm công muộn"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #. odoo-javascript
 #: code:addons/bhs_hr_attendance/static/src/components/attendance_menu/attendance_menu.xml:0
 #, python-format
 msgid "You need to work until"
-msgstr "Bạn cần làm việc đến"
+msgstr ""
 
 #. module: bhs_hr_attendance
 #: model:ir.model,name:bhs_hr_attendance.model_hr_attendance_location
@@ -402,4 +420,4 @@ msgstr ""
 #: code:addons/bhs_hr_attendance/static/src/components/attendance_menu/attendance_menu.xml:0
 #, python-format
 msgid "minutes"
-msgstr "phút"
+msgstr ""
