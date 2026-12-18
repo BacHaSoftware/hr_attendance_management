@@ -230,9 +230,8 @@ class TestAutoCheckout(AttendanceCommon, TransactionCase):
         self.assertFalse(self.env['hr.attendance'].search([
             ('employee_id', '=', attendance.employee_id.id), ('check_out', '=', False),
         ]))
-        self.assertTrue(self.env['hr.attendance'].search([
-            ('employee_id', '=', attendance.employee_id.id), ('check_out', '=', expected),
-        ]))
+        self.assertTrue((attendance | attendance.overtime_attendance_ids).filtered(
+            lambda record: record.check_out == expected))
 
     def test_cron_by_working_time(self):  # auto_checkout_by_working_time
         att = self._attendance(self.employee, utc(MONDAY, 8, 30))

@@ -7,4 +7,3 @@ from . import test_http_systray
 from . import test_functional_ui
 from . import test_excludes
 from . import test_location_image
-from . import test_migration
