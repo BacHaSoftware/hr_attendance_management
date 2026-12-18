@@ -224,24 +224,34 @@ class TestAutoCheckout(AttendanceCommon, TransactionCase):
         cron = self.env.ref(f'{MODULE}.{xmlid}')
         cron.ir_actions_server_id.with_user(cron.user_id).run()
 
+    def _assert_closed_at(self, attendance, expected):
+        """Core time rules may split a closed source into regular and overtime records."""
+        self.assertTrue(attendance.check_out)
+        self.assertFalse(self.env['hr.attendance'].search([
+            ('employee_id', '=', attendance.employee_id.id), ('check_out', '=', False),
+        ]))
+        self.assertTrue(self.env['hr.attendance'].search([
+            ('employee_id', '=', attendance.employee_id.id), ('check_out', '=', expected),
+        ]))
+
     def test_cron_by_working_time(self):  # auto_checkout_by_working_time
         att = self._attendance(self.employee, utc(MONDAY, 8, 30))
         att_1730 = self._attendance(self.employee_1730, utc(MONDAY, 8, 30))
         with freeze_time(utc(MONDAY, 17, 30)):
             self._run('bhs_ir_cron_data_checkout_17h30')
         self.assertFalse(att.check_out)
-        self.assertEqual(att_1730.check_out, utc(MONDAY, 17, 30))
+        self._assert_closed_at(att_1730, utc(MONDAY, 17, 30))
         with freeze_time(utc(MONDAY, 18, 0)):
             self._run('bhs_ir_cron_data_checkout_18h00')
-        self.assertEqual(att.check_out, utc(MONDAY, 18, 0))
+        self._assert_closed_at(att, utc(MONDAY, 18, 0))
 
     def test_cron_closes_all(self):  # auto_checkout
         att = self._attendance(self.employee, utc(MONDAY, 8, 30))
         att_1730 = self._attendance(self.employee_1730, utc(MONDAY, 8, 30))
         with freeze_time(utc(MONDAY, 23, 0)):
             self._run('bhs_ir_cron_data_checkout_6h')
-        self.assertEqual(att.check_out, utc(MONDAY, 23, 0))
-        self.assertEqual(att_1730.check_out, utc(MONDAY, 23, 0))
+        self._assert_closed_at(att, utc(MONDAY, 23, 0))
+        self._assert_closed_at(att_1730, utc(MONDAY, 23, 0))
 
     def test_all_module_crons_run(self):
         cron_ids = self.env['ir.model.data'].search([
@@ -268,12 +278,12 @@ class TestAutoCheckout(AttendanceCommon, TransactionCase):
         bad = self._attendance(employee_1730b, utc(MONDAY + timedelta(days=1), 8, 30))
         with freeze_time(utc(MONDAY, 17, 30)), self.assertLogs(f'odoo.addons.{MODULE}', level='ERROR'):
             self._run('bhs_ir_cron_data_checkout_17h30')
-        self.assertEqual(good_1730.check_out, utc(MONDAY, 17, 30))
+        self._assert_closed_at(good_1730, utc(MONDAY, 17, 30))
         self.assertFalse(good.check_out)
         self.assertFalse(bad.check_out)
         with freeze_time(utc(MONDAY, 23, 0)), self.assertLogs(f'odoo.addons.{MODULE}', level='ERROR'):
             self._run('bhs_ir_cron_data_checkout_6h')
-        self.assertEqual(good.check_out, utc(MONDAY, 23, 0))
+        self._assert_closed_at(good, utc(MONDAY, 23, 0))
         self.assertFalse(bad.check_out)
 
     def test_cron_by_working_time_tolerance(self):
@@ -284,7 +294,7 @@ class TestAutoCheckout(AttendanceCommon, TransactionCase):
             Attendance.auto_checkout_by_working_time(17.49)  # 17:29.4, another minute
             self.assertFalse(att_1730.check_out)
             Attendance.auto_checkout_by_working_time(17.5 - 1e-9)
-        self.assertEqual(att_1730.check_out, utc(MONDAY, 17, 30))
+        self._assert_closed_at(att_1730, utc(MONDAY, 17, 30))
 
     def test_employee_cannot_check_out_everybody(self):
         """Escalation: the cron methods are public (RPC) and write every open attendance with sudo()."""

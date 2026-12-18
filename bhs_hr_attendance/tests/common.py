@@ -46,6 +46,8 @@ class AttendanceCommon:
             'user_id': user.id,
             'resource_calendar_id': calendar.id,
             'tz': TZ,
+            'date_version': date(2020, 1, 1),
+            'contract_date_start': date(2020, 1, 1),
         })
         return user, employee
 
